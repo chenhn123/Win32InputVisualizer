@@ -1,0 +1,78 @@
+
+# ==========================================
+# Build output directories
+# ==========================================
+
+[Bb]in
+[Oo]bj
+[Dd]ebug
+[Rr]elease
+x86
+x64
+[Ww]in32
+[Ww]in64
+[Bb]uild
+[Bb]uilds
+out
+
+# ==========================================
+# Compiled files
+# ==========================================
+
+.exe
+.dll
+.lib
+.obj
+.o
+.pdb
+.ilk
+.pch
+.idb
+.ipch
+.exp
+.sdf
+.opensdf
+.tlog
+.lastbuildstate
+.log
+.manifest
+.res
+.resource
+
+# ==========================================
+# Visual Studio generated files
+# ==========================================
+
+.vs
+.VC.db
+.VC.VC.opendb
+.suo
+.user
+.sln.docstates
+
+# ==========================================
+# CMake generated files
+# ==========================================
+
+CMakeFiles
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+# ==========================================
+# Temporary files
+# ==========================================
+
+.tmp
+.temp
+.bak
+.swp
+~
+
+# ==========================================
+# Windows generated files
+# ==========================================
+
+Thumbs.db
+Desktop.ini
